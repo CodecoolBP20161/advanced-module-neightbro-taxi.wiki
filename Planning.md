@@ -22,9 +22,11 @@ NeighBroTaxi
 * String password
 * String passwordConfirm
 * Set<Roles> roles
+
 ##Role
 *String name
 *UUID id
 *Set<User> users
+
 ##Car
 ##Route
