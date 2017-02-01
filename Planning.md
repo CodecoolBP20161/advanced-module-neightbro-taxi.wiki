@@ -1,7 +1,10 @@
 #Micro-services
 * Email
 * RouteMatcher
+Given 2 routes and check if matches
+
 * CostSharingCalculator
+Given a route and the number of passangers and calculates the cost/person.
 
 #Application
 NeighBroTaxi
