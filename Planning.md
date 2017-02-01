@@ -24,9 +24,9 @@ NeighBroTaxi
 * Set<Roles> roles
 
 ##Role
-*String name
-*UUID id
-*Set<User> users
+* String name
+* UUID id
+* Set<User> users
 
 ##Car
 ##Route
