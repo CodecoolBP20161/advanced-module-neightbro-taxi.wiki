@@ -5,6 +5,11 @@
 
 #Application
 NeighBroTaxi
+* Registration
+* LogIn
+* LogOut
+* RouteManagement
+* Messaging system
 
 #Database tables
 ##User
