@@ -22,11 +22,19 @@ NeighBroTaxi
 * String password
 * String passwordConfirm
 * Set<Roles> roles
+------ @ edit profile user story. ------
+* Car car (FK)
 
 ##Role
 * String name
 * UUID id
 * Set<User> users
 
-##Car
+##Car (@ edit profile user story.)
+* String brand
+* String type
+* UUID id
+------ @ fee calculator ------
+* Float consumption
+
 ##Route
