@@ -22,7 +22,7 @@ NeighBroTaxi
 * String password
 * String passwordConfirm
 * Set<Roles> roles
------- @ edit profile user story. ------
+* ------ @ edit profile user story. ------
 * Car car (FK)
 
 ##Role
@@ -34,7 +34,7 @@ NeighBroTaxi
 * String brand
 * String type
 * UUID id
------- @ fee calculator ------
+* ------ @ fee calculator ------
 * Float consumption
 
 ##Route
