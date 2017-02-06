@@ -1,5 +1,7 @@
 #UserController#
 
+##PORT: 9000##
+
 ###/registration###
 Got a JSON string with the user datas (name, email, password, passwordConfirm).
 
