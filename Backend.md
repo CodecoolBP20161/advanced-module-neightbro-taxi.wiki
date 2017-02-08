@@ -14,6 +14,24 @@ If all field is valid, then save the user into the database, and returns the sav
 ###`/logged-in-user`###
 Give back the JSON object of the logged in user.
 
+_example:_
+```
+{
+  "id": "67543243-f8db-404a-a181-78c41b193612",
+  "name": "namename2",
+  "email": "valamiuser@email.com",
+  "username": "valamiuser@email.com",
+  "password": "$2a$10$44E0rrmKDtml6l1/ywsbde.utsccfzhpMPTGN344Ewa.6SYcxjhmS",
+  "passwordConfirm": null,
+  "roles": [
+    {
+      "id": "f25d438e-ed4e-11e6-bc64-92361f002671",
+      "name": "user"
+    }
+  ]
+}
+```
+
 ***
 #UserController#
 
