@@ -34,6 +34,14 @@ Authorize the user and give back a message. There's three possible messages:
 
 * `Please Log In!` - if you send a GET req instead of POST
 
+_example:_
+```
+{
+    "username": "user@email.com",
+    "password": "password"
+}
+```
+
 ###/logout###
 Logging out the currently logged in user.
 Response:
