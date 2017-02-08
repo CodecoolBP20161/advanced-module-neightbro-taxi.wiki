@@ -44,7 +44,7 @@ Response:
 ***
 #Youe can user the following methods to make custom queries. (For admin roled users only):#
 
-    >{
+    > {
      > "_links": {
       >  "users": {
        >   "href": "http://localhost:9000/users{?page,size,sort}",
@@ -58,4 +58,4 @@ Response:
        >   "href": "http://localhost:9000/profile"
        > }
      > }
-    >}
+    > }
