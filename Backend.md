@@ -24,12 +24,12 @@ Got a JSON string with the user login datas:
  * username - in this case email, but the expected key name is username!!
  * password - didnt hashed one!
 
-##method=POST##
+**method=POST**
 Authorize the user and give back a message. There's three possible messages:
 * `Your username and password is invalid.`
 * `Successfully logged in!` (- if the login was successful, then it redirects to the /welcome page with this message, but its irrelevant, cause you will get only the string)
 
-##method=GET##
+**method=GET**
 * `Please Log In!` - if you send a GET req instead of POST
 
 ###/logout###
