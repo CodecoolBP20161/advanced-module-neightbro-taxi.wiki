@@ -11,7 +11,7 @@ If all field is valid, then save the user into the database, and returns the sav
 
 **Be careful!!** Use keys in JSON equals to the User entity field names, so the method can cast it to a user object.
 
-###/logged-in-user###
+###`/logged-in-user`###
 Give back the JSON object of the logged in user.
 
 ***
@@ -19,7 +19,7 @@ Give back the JSON object of the logged in user.
 
 ##PORT: 9000##
 
-`###/login###`
+###`/login`###
 Got a JSON string with the user login datas:
  * username - in this case email, but the expected key name is username!!
  * password - didnt hashed one!
@@ -42,7 +42,7 @@ _example:_
 }
 ```
 
-`###/logout###`
+###`/logout`###
 Logging out the currently logged in user.
 Response:
 `You have been logged out successfully.`
