@@ -41,9 +41,7 @@ _example:_
     "password": "password"
 }
 ```
-
-
-
+######
 ###`/logout`###
 Logging out the currently logged in user.
 
