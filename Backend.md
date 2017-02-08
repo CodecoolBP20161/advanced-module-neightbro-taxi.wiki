@@ -43,20 +43,19 @@ Response:
 
 ***
 #Youe can user the following methods to make custom queries. (For admin roled users only):#
-`
-    {
-      "_links": {
-        "users": {
-          "href": "http://localhost:9000/users{?page,size,sort}",
-          "templated": true
-        },
-        "userRoles": {
-          "href": "http://localhost:9000/user-roles{?page,size,sort}",
-          "templated": true
-        },
-        "profile": {
-          "href": "http://localhost:9000/profile"
-        }
-      }
-    }
-`
+
+    >{
+     > "_links": {
+      >  "users": {
+       >   "href": "http://localhost:9000/users{?page,size,sort}",
+        >  "templated": true
+       > },
+       > "userRoles": {
+       >   "href": "http://localhost:9000/user-roles{?page,size,sort}",
+       >   "templated": true
+       > },
+       > "profile": {
+       >   "href": "http://localhost:9000/profile"
+       > }
+     > }
+    >}
