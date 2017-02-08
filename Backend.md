@@ -21,22 +21,30 @@ Give back the JSON object of the logged in user.
 
 ###/login###
 Got a JSON string with the user login datas:
- username (in this case email, but the expected key name is username!!)
- password).
+ * username - in this case email, but the expected key name is username!!
+ * password - didnt hashed one!
 
-This will validate the given datas (email already in use, not matched password, too short/long pw, empty fields, email not valid format) and give back a JSON with the error details.
+##method=POST##
+Authorize the user and give back a message. There's three possible messages:
+* `Your username and password is invalid.`
+* `Successfully logged in!` (- if the login was successful, then it redirects to the /welcome page with this message, but its irrelevant, cause you will get only the string)
 
-If all field is valid, then save the user into the database, and returns the saved user as JSON.
+##method=GET##
+* `Please Log In!` - if you send a GET req instead of POST
 
-**Be careful!!** Use keys in JSON equals to the User entity field names, so the method can cast it to a user object.
+###/logout###
+Logging out the currently logged in user.
+Response:
+`You have been logged out successfully.`
 
 
 
 
 
 ***
-Youe can user the following methods to make custom queries. (For admin roled users only):
-    `{
+#Youe can user the following methods to make custom queries. (For admin roled users only):#
+`
+    {
       "_links": {
         "users": {
           "href": "http://localhost:9000/users{?page,size,sort}",
@@ -50,4 +58,5 @@ Youe can user the following methods to make custom queries. (For admin roled use
           "href": "http://localhost:9000/profile"
         }
       }
-    }`
+    }
+`
