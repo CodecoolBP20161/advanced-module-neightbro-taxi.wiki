@@ -2,7 +2,7 @@
 
 ##PORT: 9000##
 
-###/registration###
+`###/registration###`
 Got a JSON string with the user datas (name, email, password, passwordConfirm).
 
 This will validate the given datas (email already in use, not matched password, too short/long pw, empty fields, email not valid format) and give back a JSON with the error details.
@@ -19,7 +19,7 @@ Give back the JSON object of the logged in user.
 
 ##PORT: 9000##
 
-###/login###
+`###/login###`
 Got a JSON string with the user login datas:
  * username - in this case email, but the expected key name is username!!
  * password - didnt hashed one!
@@ -42,7 +42,7 @@ _example:_
 }
 ```
 
-###/logout###
+`###/logout###`
 Logging out the currently logged in user.
 Response:
 `You have been logged out successfully.`
