@@ -2,7 +2,7 @@
 
 ##PORT: 9000##
 
-`###/registration###`
+###`/registration`###
 Got a JSON string with the user datas (name, email, password, passwordConfirm).
 
 This will validate the given datas (email already in use, not matched password, too short/long pw, empty fields, email not valid format) and give back a JSON with the error details.
