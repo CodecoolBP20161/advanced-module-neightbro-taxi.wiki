@@ -32,8 +32,11 @@ _example:_
 
 ##PORT: 9000##
 
-###`/user-login`### (available on login fix branch)
-###`/login`### (available on TAXI-8 branch)
+###`/user-login`###
+(available on login fix branch)
+###`/login`### 
+(available on TAXI-8 branch)
+
 Got a JSON string with the user login datas:
  * username - in this case email, but the expected key name is username!!
  * password - didnt hashed one!
