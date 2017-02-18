@@ -1,6 +1,4 @@
-#RestUserController#
-
-##PORT: 9000##
+#UserController#
 
 ###`/registration`###
 Got a JSON string with the user datas (name, email, password, passwordConfirm).
@@ -31,9 +29,6 @@ _example:_
   ]
 }
 ```
-
-***
-#UserController#
 
 ##PORT: 9000##
 
