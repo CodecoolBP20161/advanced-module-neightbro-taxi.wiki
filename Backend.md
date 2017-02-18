@@ -72,7 +72,7 @@ Response:
 
 
 ***
-#Youe can user the following methods to make custom queries. (For admin roled users only):#
+#Youe can use the following routes to make custom queries. (For admin roled users only):#
 ```
 {
   "_links": {
