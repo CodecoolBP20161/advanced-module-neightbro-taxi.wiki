@@ -37,7 +37,7 @@ _example:_
 
 ##PORT: 9000##
 
-###`/login`###
+###`/user-login`###
 Got a JSON string with the user login datas:
  * username - in this case email, but the expected key name is username!!
  * password - didnt hashed one!
