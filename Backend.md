@@ -34,7 +34,8 @@ _example:_
 
 ###`/user-login`###
 (available on login fix branch)
-###`/login`### 
+
+###`/login`###
 (available on TAXI-8 branch)
 
 Got a JSON string with the user login datas:
