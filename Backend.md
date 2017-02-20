@@ -75,7 +75,7 @@ Authorize the user and give back a message. There's three possible messages:
 }
 ```
 * When a user is already logged in in this session:
-'''
+```
 {
   "errorMessages": [
     "A user is already logged-in in this session!"
@@ -96,7 +96,7 @@ Authorize the user and give back a message. There's three possible messages:
     ]
   }
 }
-'''
+```
 
 * If the login was successful:
 ```
