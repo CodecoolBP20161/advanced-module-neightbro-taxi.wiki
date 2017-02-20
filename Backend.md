@@ -54,7 +54,7 @@ _**If there's no logged-in user the response is:**_
 ###`/user-login`###
 (Spring Security Redirection Handled)
 
-###'/login'###
+###`/login`###
 (Spring Security Redirection NOT Handled. Use only without browsers!)
 
 Got a JSON string with the user login datas:
