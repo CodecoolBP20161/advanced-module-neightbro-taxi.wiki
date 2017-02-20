@@ -33,10 +33,10 @@ _example:_
 ##PORT: 9000##
 
 ###`/user-login`###
-(available on login fix branch)
+(Spring Security Redirection Handled)
 
-###`/login`###
-(available on TAXI-8 branch)
+###'/login'###
+(Spring Security Redirection NOT Handled. Use only without browsers!)
 
 Got a JSON string with the user login datas:
  * username - in this case email, but the expected key name is username!!
@@ -45,8 +45,71 @@ Got a JSON string with the user login datas:
 **method=POST**
 
 Authorize the user and give back a message. There's three possible messages:
-* `` (null) - if password or username is invalid
-* `Successfully logged in!` (- if the login was successful, then it redirects to the /welcome page with this message, but its irrelevant, cause you will get only the string)
+* If password or username is invalid:
+```
+{
+  "errorMessages": [
+    "Invalid username or password!"
+  ],
+  "infoMessages": [],
+  "loggedInUser": {
+    "id": null,
+    "name": "anonymous",
+    "email": "anonymous@anonymous.com",
+    "username": null,
+    "password": null,
+    "passwordConfirm": null,
+    "roles": null
+  }
+}
+```
+* When a user is already logged in in this session:
+'''
+{
+  "errorMessages": [
+    "A user is already logged-in in this session!"
+  ],
+  "infoMessages": [],
+  "loggedInUser": {
+    "id": 4,
+    "name": "Ádám Horváth",
+    "email": "horada1991@gmail.com",
+    "username": "horada1991@gmail.com",
+    "password": "$2a$10$CtaoeWfa2lkZNq/o4EmC5uyGbzsmqrj9i8tZxhmCkRmNsmsWDo2gG",
+    "passwordConfirm": null,
+    "roles": [
+      {
+        "id": 3,
+        "name": "USER"
+      }
+    ]
+  }
+}
+'''
+
+* If the login was successful:
+```
+{
+  "errorMessages": [],
+  "infoMessages": [
+    "Successfully logged in!"
+  ],
+  "loggedInUser": {
+    "id": 4,
+    "name": "Ádám Horváth",
+    "email": "horada1991@gmail.com",
+    "username": "horada1991@gmail.com",
+    "password": "$2a$10$CtaoeWfa2lkZNq/o4EmC5uyGbzsmqrj9i8tZxhmCkRmNsmsWDo2gG",
+    "passwordConfirm": null,
+    "roles": [
+      {
+        "id": 3,
+        "name": "USER"
+      }
+    ]
+  }
+}
+```
 
 **method=GET**
 
@@ -64,9 +127,23 @@ _example:_
 Logging out the currently logged in user.
 
 Response:
-
-`You have been logged out successfully.`
-
+```
+{
+  "errorMessages": [],
+  "infoMessages": [
+    "You have been logged out successfully."
+  ],
+  "loggedInUser": {
+    "id": null,
+    "name": "anonymous",
+    "email": "anonymous@anonymous.com",
+    "username": null,
+    "password": null,
+    "passwordConfirm": null,
+    "roles": null
+  }
+}
+```
 
 
 
