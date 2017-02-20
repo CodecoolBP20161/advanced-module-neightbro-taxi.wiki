@@ -29,7 +29,8 @@ _example:_
   ]
 }
 ```
-If there's no logged-in user the response is:
+
+_**If there's no logged-in user the response is:**_
 ```
 {
   "errorMessages": [
