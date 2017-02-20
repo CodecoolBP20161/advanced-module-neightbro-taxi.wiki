@@ -15,25 +15,38 @@ Give back the JSON object of the logged in user.
 _example:_
 ```
 {
-  "errorMessages": [],
+  "id": 4,
+  "name": "Ádám Horváth",
+  "email": "horada1991@gmail.com",
+  "username": "horada1991@gmail.com",
+  "password": "$2a$10$CtaoeWfa2lkZNq/o4EmC5uyGbzsmqrj9i8tZxhmCkRmNsmsWDo2gG",
+  "passwordConfirm": null,
+  "roles": [
+    {
+      "id": 3,
+      "name": "USER"
+    }
+  ]
+}
+```
+If there's no logged-in user the response is:
+```
+{
+  "errorMessages": [
+    "Nobody is logged in!"
+  ],
   "infoMessages": [],
   "loggedInUser": {
-    "id": 4,
-    "name": "Ádám Horváth",
-    "email": "horada1991@gmail.com",
-    "username": "horada1991@gmail.com",
-    "password": "$2a$10$CtaoeWfa2lkZNq/o4EmC5uyGbzsmqrj9i8tZxhmCkRmNsmsWDo2gG",
+    "id": null,
+    "name": "anonymous",
+    "email": "anonymous@anonymous.com",
+    "username": null,
+    "password": null,
     "passwordConfirm": null,
-    "roles": [
-      {
-        "id": 3,
-        "name": "USER"
-      }
-    ]
+    "roles": null
   }
 }
 ```
-If there's no logged-in user the errorMessage is: `Nobody is logged in!`
 
 ##PORT: 9000##
 
@@ -57,15 +70,7 @@ Authorize the user and give back a message. There's three possible messages:
     "Invalid username or password!"
   ],
   "infoMessages": [],
-  "loggedInUser": {
-    "id": null,
-    "name": "anonymous",
-    "email": "anonymous@anonymous.com",
-    "username": null,
-    "password": null,
-    "passwordConfirm": null,
-    "roles": null
-  }
+  "loggedInUser": {...}
 }
 ```
 * When a user is already logged in in this session:
