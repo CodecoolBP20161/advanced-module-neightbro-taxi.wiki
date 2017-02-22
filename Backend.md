@@ -137,6 +137,11 @@ _example:_
 ###`/logout`###
 Logging out the currently logged in user.
 
+Its not working with web frontend!
+
+###`/user-logout`###
+This is working with web frontend!
+
 Response:
 ```
 {
