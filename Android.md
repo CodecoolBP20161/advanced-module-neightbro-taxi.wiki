@@ -24,3 +24,6 @@
 * **INTERNET**
 * **ACCESS_NETWORK_STATE**
 * **CHANGE_WIFI_STATE** _(for testing)_
+
+# Activities
+_coming soon ..._
