@@ -21,6 +21,7 @@ NeighBroTaxi
 * String email
 * String password
 * String passwordConfirm
+* String username
 * Set<Roles> roles
 * ------ @ edit profile user story. ------
 * Car car (FK)
