@@ -17,7 +17,7 @@ NeighBroTaxi
 #Database tables
 ##User
 * String name
-* UUID id
+* Integer id
 * String email
 * String password
 * String passwordConfirm
@@ -27,13 +27,13 @@ NeighBroTaxi
 
 ##Role
 * String name
-* UUID id
+* Integer id
 * Set<User> users
 
 ##Car (@ edit profile user story.)
 * String brand
 * String type
-* UUID id
+* Integer id
 * ------ @ fee calculator ------
 * Float consumption
 
