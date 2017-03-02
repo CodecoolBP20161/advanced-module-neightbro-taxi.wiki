@@ -1,3 +1,15 @@
+# About
+* **VERSION: 0.2** - Alpha
+
+###### Running
+* Open res/values/string
+* Set second value to the correct (_wlo1_) ip address (_wifi "localhost"_)
+
+  _(Otherwise you will get a Server Error alert!)_
+* Running the app
+
+**If you get stack, ask help from the dev. team! Thanks!** :relaxed: 
+
 # Technical Requirements
 * Minimum SDK: 23, Android 6.0, _Marshmallow_
 * Target SDK: 25, Android 7.1, _Nougat_
