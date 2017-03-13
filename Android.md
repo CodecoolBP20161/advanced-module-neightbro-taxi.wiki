@@ -1,7 +1,20 @@
 # About
-* **VERSION: 0.2** - Alpha
+* **VERSION: 0.3** - Alpha
 
-###### Running
+# Running
+
+###### Developer/Tester mode
+* Install the app.
+  _(Enable USB debugging, run with etc. [Android Studio](https://developer.android.com/studio/index.html))_
+* Then you can log in with test account:
+
+  _(t@es.t,DEVELOPER)_
+
+**No internet or server connection required!**
+
+**_Every changes stored only locally!_**
+
+###### Manual
 * Open res/values/string
 * Set second value to the correct (_wlo1_) ip address (_wifi "localhost"_)
 
@@ -37,5 +50,16 @@
 * **ACCESS_NETWORK_STATE**
 * **CHANGE_WIFI_STATE** _(for testing)_
 
-# Activities
+# Activities Responsibility:
+
+###MainActivity
+######Main screen
+######Profile screen
+######Handle FormActivity
+###FormActivity
+######Manage form on screen
+######Validate it as excepted
+######Handle authentication
+
+# Milestone Feature Note
 _coming soon ..._
