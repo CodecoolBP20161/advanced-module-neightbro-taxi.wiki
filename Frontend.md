@@ -13,6 +13,13 @@ The showNavbar shows (_surprise_) the navbar if the root locations are correct.
 * login
 * loginMenu
 
+## Templates
+
+* login.html
+Works with loginCtrl.
+* loginMenu.html
+Handles the login and registration directives.
+
 ## Styles
 
 * main.css
