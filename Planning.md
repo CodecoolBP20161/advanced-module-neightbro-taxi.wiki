@@ -1,7 +1,7 @@
 # Sprint 5
 These are the sprint main goals. We will check this list for the "salary".
 
-## 0.
+## 0. (NOT ANDROID)
 * Research custom terminal commands for automatic heroku deployment
 * Merge the WebFrontend and Spring Backend
 
