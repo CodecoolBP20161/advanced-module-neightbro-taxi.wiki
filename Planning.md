@@ -12,8 +12,7 @@ These are the sprint main goals. We will check this list for the "salary".
 
 
 ## 2. TAXI-15 Route Details
-* Show routes of the logged in user @frontend
-    If you feel the power show it not only as a list of start, end, time string, but when I click on a sepcific route I can see the route on a map.
+* Show routes of the logged in user @frontend. _If you feel the power show it not only as a list of start, end, time string, but when I click on a sepcific route I can see the route on a map._
 * Give back the logged in users route in json @backend
 
 ## 3. BACKEND - TAXI-17 Find Matching Routes
