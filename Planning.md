@@ -1,41 +1,21 @@
-#Micro-services
-* Email
-* RouteMatcher
-Given 2 routes and check if matches
+# Sprint 5
+These are the sprint main goals. We will check this list for the "salary".
 
-* CostSharingCalculator
-Given a route and the number of passangers and calculates the cost/person.
+## 0.
+* Research custom terminal commands for automatic heroku deployment
+* Merge the WebFrontend and Spring Backend
 
-#Application
-NeighBroTaxi
-* Registration
-* LogIn
-* LogOut
-* RouteManagement
-* Messaging system
 
-#Database tables
-##User
-* String name
-* Integer id
-* String email
-* String password
-* String passwordConfirm
-* String username
-* Set<Roles> roles
-* ------ @ edit profile user story. ------
-* Car car (FK)
+## 1. TAXI-13 Route Adding
+* Add new route by clicking on a MAP @frontend
+* "Add new route" API ROUTE on the server side
 
-##Role
-* String name
-* Integer id
-* Set<User> users
 
-##Car (@ edit profile user story.)
-* String brand
-* String type
-* Integer id
-* ------ @ fee calculator ------
-* Float consumption
+## 2. TAXI-15 Route Details
+* Show routes of the logged in user @frontend
+    If you feel the power show it not only as a list of start, end, time string, but when I click on a sepcific route I can see the route on a map.
+* Give back the logged in users route in json @backend
 
-##Route
+## 3. BACKEND - TAXI-17 Find Matching Routes
+* Big fucking planning of the base setup of this service (how to give back the info, how to communicate with frontend or with the main app.. etc.)
+* Define the steps of this user story's future progress. (e.g. 1. check the endpoint-startpoint, 2. check the endpoint-closestPoint.... etc.)
